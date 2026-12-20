@@ -26,13 +26,12 @@ To write a Python program that sorts a dictionary's:
    - Convert the result to a dictionary using `dict()`
 5. **Display** the original and sorted dictionaries.
 6. **End the program.**
-
----
-
 ## 🧪Program
-Add Code here
+<img width="888" height="410" alt="image" src="https://github.com/user-attachments/assets/acd74de5-89e5-4cb6-bb10-42e9248ae1de" />
+
 
 ## Sample Output
+<img width="933" height="298" alt="image" src="https://github.com/user-attachments/assets/65fd159b-bd63-450d-a926-ed7bb7ab32a2" />
 
 ## Result
-
+Hence the program and output is obtained
